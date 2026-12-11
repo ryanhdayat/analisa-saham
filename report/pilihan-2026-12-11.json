@@ -1,0 +1,20 @@
+[
+ {
+  "code": "GULA",
+  "name": "PT Aman Agrindo Tbk",
+  "date": "2026-12-11",
+  "entry": 795,
+  "stop": 728.8010365582105,
+  "target": 810,
+  "label": "hati-hati"
+ },
+ {
+  "code": "AYAM",
+  "name": "PT Janu Putra Sejahtera Tbk.",
+  "date": "2026-12-11",
+  "entry": 580,
+  "stop": 542.5036224486919,
+  "target": 625,
+  "label": "hati-hati"
+ }
+]
