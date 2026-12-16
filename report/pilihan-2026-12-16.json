@@ -1,0 +1,38 @@
+[
+ {
+  "code": "GULA",
+  "name": "PT Aman Agrindo Tbk",
+  "date": "2026-12-16",
+  "entry": 820,
+  "stop": 778.389532550433,
+  "target": 840,
+  "label": "hati-hati"
+ },
+ {
+  "code": "MKAP",
+  "name": "PT Multikarya Asia Pasifik Raya Tbk",
+  "date": "2026-12-16",
+  "entry": 1160,
+  "stop": 1119.167125787772,
+  "target": 1200,
+  "label": "hati-hati"
+ },
+ {
+  "code": "AALI",
+  "name": "PT Astra Agro Lestari Tbk",
+  "date": "2026-12-16",
+  "entry": 9525,
+  "stop": 8446.270318828609,
+  "target": 9850,
+  "label": "hati-hati"
+ },
+ {
+  "code": "AYAM",
+  "name": "PT Janu Putra Sejahtera Tbk.",
+  "date": "2026-12-16",
+  "entry": 555,
+  "stop": 479.29972978125954,
+  "target": 595,
+  "label": "hati-hati"
+ }
+]
